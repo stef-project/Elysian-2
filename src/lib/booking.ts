@@ -8,7 +8,7 @@
 export const PHONE_E164 = "447742091557"; // format international sans "+"
 export const PHONE_DISPLAY = "07742 091557";
 export const EMAIL = "info@elysian-institute.com";
-export const ADDRESS = "61 Kensington Church Street, London W8 4BA";
+export const ADDRESS = "10 Redcliffe Street, Chelsea, London SW10 9DT";
 
 // Identité légale de la société (mentions légales — Companies Act 2006 /
 // Trading Disclosures Regulations 2015). "Elysian Paris" est le nom
@@ -16,8 +16,12 @@ export const ADDRESS = "61 Kensington Church Street, London W8 4BA";
 export const COMPANY_LEGAL_NAME = "ELYSIAN-PARIS LTD";
 export const COMPANY_NUMBER = "15631370";
 export const COMPANY_JURISDICTION = "England and Wales";
+// ⚠️ Ceci n'est qu'un changement de texte sur le site. Si c'est aussi la
+// nouvelle adresse officielle de l'entreprise, un formulaire AD01 doit être
+// déposé séparément auprès de Companies House — ce fichier ne fait rien de
+// tel.
 export const COMPANY_REGISTERED_OFFICE =
-  "61 Kensington Church Street, Saachi Wellness, London, England, W8 4BA";
+  "10 Redcliffe Street, Westminster Women's Clinic, Chelsea, London, England, SW10 9DT";
 
 // WhatsApp (message pré-rempli par défaut)
 export const WHATSAPP_URL =

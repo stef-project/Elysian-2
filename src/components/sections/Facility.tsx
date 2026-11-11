@@ -39,11 +39,11 @@ export function Facility() {
                   Address
                 </p>
                 <p className="font-sans text-foreground font-light leading-relaxed">
-                  61 Kensington Church Street<br />
-                  London, W8 4BA
+                  10 Redcliffe Street, Chelsea<br />
+                  London, SW10 9DT
                 </p>
                 <a
-                  href="https://maps.google.com/?q=61+Kensington+Church+Street+London+W8+4BA"
+                  href="https://maps.google.com/?q=10+Redcliffe+Street+Chelsea+London+SW10+9DT"
                   target="_blank"
                   rel="noopener noreferrer"
                   data-testid="link-view-map"

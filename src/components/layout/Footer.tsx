@@ -163,8 +163,8 @@ export function Footer() {
             </ul>
             <div className="space-y-3">
               <p className="font-sans text-xs text-[#F7F5F2]/50 font-light leading-relaxed">
-                61 Kensington Church Street<br />
-                London, W8 4BA
+                10 Redcliffe Street, Chelsea<br />
+                London, SW10 9DT
               </p>
               <p className="font-sans text-xs text-[#F7F5F2]/50 font-light">
                 Mon to Sun · By appointment only
