@@ -3,6 +3,7 @@ import { useLocation } from "wouter";
 import { subscribeToNewsletter } from "../../lib/packageBooking";
 import { trackNewsletterView, trackNewsletterDismiss, trackNewsletterSubscribe } from "../../lib/analytics";
 import { isFlashOfferActive } from "../../lib/flashOffer";
+import { isDecemberSpecialActive } from "../../lib/decemberSpecial";
 
 // Jamais montré pendant un parcours transactionnel en cours (réservation,
 // achat, vérification de dossier) — uniquement sur les pages de découverte.
@@ -36,8 +37,9 @@ export function NewsletterPopup() {
 
   useEffect(() => {
     // Une seule offre affichée à la fois : l'offre flash (ponctuelle, urgente)
-    // prend le pas sur la newsletter tant qu'elle est active.
-    if (isFlashOfferActive()) return;
+    // et l'offre de décembre prennent le pas sur la newsletter tant qu'elles
+    // sont actives.
+    if (isFlashOfferActive() || isDecemberSpecialActive()) return;
     if (HIDDEN_PATH_PREFIXES.some((prefix) => location.startsWith(prefix))) return;
     let alreadySeen = false;
     try {

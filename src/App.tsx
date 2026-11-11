@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { NewsletterPopup } from "@/components/ui/NewsletterPopup";
 import { FlashOfferPopup } from "@/components/ui/FlashOfferPopup";
+import { DecemberSpecialPopup } from "@/components/ui/DecemberSpecialPopup";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Legal from "@/pages/Legal";
@@ -84,6 +85,7 @@ function App() {
             <Router />
             <NewsletterPopup />
             <FlashOfferPopup />
+            <DecemberSpecialPopup />
           </WouterRouter>
           <Toaster />
         </TooltipProvider>
