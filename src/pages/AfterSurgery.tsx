@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "Where are you located?",
-    a: "Our private studio is at 61 Kensington Church Street, London W8 4BA, in the heart of Kensington, Central London. By appointment only.",
+    a: "Our private studio is at 10 Redcliffe Street, Chelsea, London SW10 9DT. By appointment only.",
   },
 ];
 

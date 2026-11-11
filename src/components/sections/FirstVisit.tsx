@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 // d'inventé, aucune nouvelle politique de réservation/préparation créée.
 const steps = [
   { n: "01", title: "Before", body: "A short message confirming your appointment, with a few questions about what you're looking to achieve. You don't need to arrive knowing exactly which treatment you need, that's decided together." },
-  { n: "02", title: "Arrival", body: "By appointment only, one client at a time. 61 Kensington Church Street." },
+  { n: "02", title: "Arrival", body: "By appointment only, one client at a time. 10 Redcliffe Street, Chelsea." },
   { n: "03", title: "Assessment", body: "Every session opens with the Assess step: what your body needs today, not a repeated script. Sessions typically run 60 to 90 minutes, depending on the treatment selected." },
   { n: "04", title: "Aftercare", body: "Simple, practical guidance so results hold after you leave. If a follow-up session is right for you, it's booked the same way as your first." },
 ];
