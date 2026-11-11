@@ -19,7 +19,7 @@ const PACKAGE_BOOKING_ENABLED = import.meta.env.VITE_PACKAGE_BOOKING_ENABLED ===
 // la visibilité sur desktop.
 const SINGLE_SESSION_BOOKING_ENABLED = import.meta.env.VITE_SINGLE_SESSION_BOOKING_ENABLED === "true";
 
-export function TopBar({ location = "Kensington, London" }: TopBarProps) {
+export function TopBar({ location = "Chelsea, London" }: TopBarProps) {
   return (
     <div className="w-full bg-[#1A1A1A] py-2.5 px-4 z-50 relative">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
