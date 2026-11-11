@@ -30,3 +30,6 @@ jobs:
 
       - name: Verify package-booking (syntax, function parity, undeclared constants)
         run: node package-booking/verify.cjs
+
+      - name: Verify TOUT-EN-UN.gs matches the individual files exactly
+        run: node package-booking/build-combined.cjs --check
