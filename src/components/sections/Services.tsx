@@ -75,7 +75,7 @@ const groups = [
         name: "Post-Op Care",
         subtitle: null,
         duration: "60 min",
-        price: "£130",
+        price: "£120",
         packageNote: "Package recommended",
         packageSummary: "10 sessions · £1200",
         packageLink: "/buy-package",
