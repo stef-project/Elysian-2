@@ -18,7 +18,7 @@ export function FinalCTA() {
           Ready to begin?
         </h2>
         <p className="font-sans text-[#F7F5F2]/60 font-light leading-[1.9] mb-10">
-          Private, by appointment only, in Kensington and Chelsea.
+          Private, by appointment only, in Chelsea.
         </p>
         <a
           href={BOOKING_URL}

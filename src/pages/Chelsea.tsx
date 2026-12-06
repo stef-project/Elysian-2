@@ -49,10 +49,10 @@ export default function Chelsea() {
         </div>
 
         <Link
-          href="/kensington"
+          href="/"
           className="font-sans text-xs text-muted-foreground/70 hover:text-primary font-light underline underline-offset-4 transition-colors duration-300"
         >
-          Visit our permanent studio in Kensington
+          Visit our main studio at Westminster Women's Clinic
         </Link>
       </main>
 

@@ -16,6 +16,10 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/kensington", "destination": "/", "permanent": true },
+    { "source": "/studios", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/lymphatic-drainage-after-surgery",

@@ -39,7 +39,7 @@ export function Method() {
           className="max-w-3xl"
         >
           <p className="font-sans text-[11px] tracking-[0.25em] uppercase text-[#BF944A] mb-6">
-            Trained in France · Kensington, London
+            Trained in France · Chelsea, London
           </p>
           <h2 className="font-serif text-4xl md:text-6xl text-[#F7F5F2] font-light leading-[1.05] mb-8">
             The Elysian Paris<br />
