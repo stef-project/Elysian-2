@@ -78,7 +78,7 @@ export function CorporateModal() {
           <div className="aspect-[21/6] overflow-hidden relative">
             <img
               src={l1Image}
-              alt="Corporate wellness session at Elysian Paris, Kensington"
+              alt="Corporate wellness session at Elysian Paris, Chelsea"
               loading="lazy"
               decoding="async"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

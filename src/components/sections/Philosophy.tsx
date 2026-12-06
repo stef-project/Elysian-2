@@ -29,7 +29,7 @@ export function Philosophy() {
           >
             <img
               src={clinicianImage}
-              alt="Founder and French-trained lymphatic drainage therapist at Elysian Paris, Kensington, London"
+              alt="Founder and French-trained lymphatic drainage therapist at Elysian Paris, Chelsea, London"
               loading="lazy"
               decoding="async"
               className="w-full aspect-[3/4] object-cover object-top"
@@ -134,7 +134,7 @@ export function Philosophy() {
             { value: "French", label: "Trained therapist" },
             { value: "Session 1", label: "Visible results" },
             { value: "6", label: "Signature treatments" },
-            { value: "W8", label: "Kensington, London" },
+            { value: "SW10", label: "Chelsea, London" },
           ].map((stat, i) => (
             <div key={i}>
               <p className="font-serif text-3xl text-[#1A1A1A] mb-2">{stat.value}</p>

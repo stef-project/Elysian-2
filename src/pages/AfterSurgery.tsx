@@ -76,7 +76,7 @@ export default function AfterSurgery() {
               transition={{ duration: 0.8 }}
               className="font-sans text-[11px] tracking-[0.25em] uppercase text-primary mb-6"
             >
-              Post-Op Recovery · Kensington, London
+              Post-Op Recovery · Chelsea, London
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
@@ -96,7 +96,7 @@ export default function AfterSurgery() {
               Gentle, hands-led manual lymphatic drainage to help reduce swelling,
               ease discomfort and support a smoother recovery after cosmetic and
               aesthetic surgery, delivered through The Elysian Paris Method™ in a
-              private Kensington studio.
+              private Chelsea studio.
             </motion.p>
           </div>
         </section>

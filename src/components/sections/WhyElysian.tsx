@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 // la fondatrice — reformulé en 6 affirmations courtes. "Bespoke" n'est
 // volontairement pas repris ici, déjà utilisé ailleurs sur le site.
 const pillars = [
-  { label: "Private", body: "One-to-one, by appointment only. Kensington and Chelsea." },
-  { label: "French-Trained", body: "Trained in France, practising in Kensington." },
+  { label: "Private", body: "One-to-one, by appointment only. Chelsea, London." },
+  { label: "French-Trained", body: "Trained in France, practising in Chelsea." },
   { label: "Tailored", body: "Every session starts with an assessment, not a script." },
   { label: "Signature Method", body: "The Elysian Paris Method™, trained in France, refined into something distinctly our own." },
   { label: "Results-Led", body: "Real clients, real sessions. No invented numbers, no overpromising." },

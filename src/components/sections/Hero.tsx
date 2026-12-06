@@ -9,7 +9,7 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
-          alt="Lymphatic drainage and body contouring clinic, Elysian Paris, Kensington, London"
+          alt="Lymphatic drainage and body contouring clinic, Elysian Paris, Chelsea, London"
           fetchPriority="high"
           decoding="async"
           className="w-full h-full object-cover"
@@ -44,7 +44,7 @@ export function Hero() {
           className="font-sans text-base md:text-xl text-[#F7F5F2]/85 font-light max-w-2xl mx-auto leading-relaxed mb-5"
         >
           A private lymphatic sculpting method, trained in France and
-          practised by hand in Kensington and Chelsea. One practitioner.
+          practised by hand in Chelsea. One practitioner.
           One method. Nothing else like it in London.
         </motion.p>
 
@@ -54,7 +54,7 @@ export function Hero() {
           transition={{ duration: 1.2, delay: 1.1 }}
           className="font-sans text-[11px] tracking-[0.2em] uppercase text-[#F7F5F2]/60 mb-10"
         >
-          London, Kensington &amp; Chelsea
+          London, Chelsea
         </motion.p>
 
         <motion.div
@@ -63,12 +63,12 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 1.3 }}
           className="flex flex-col items-center gap-5"
         >
-          {/* Un seul CTA dominant — le choix du studio (Kensington/Chelsea)
-              se fait plus loin dans le parcours, au niveau du soin choisi,
-              jamais ici en même poids que l'action principale. */}
+          {/* Un seul CTA dominant — le choix du soin (et du studio quand il y
+              en a plusieurs) se fait plus loin dans le parcours, jamais ici
+              en même poids que l'action principale. */}
           <a
             href={BOOKING_URL}
-            data-testid="button-book-kensington"
+            data-testid="button-book-main"
             onClick={() => trackBookClick("hero_primary")}
             className="font-sans text-xs tracking-[0.2em] uppercase bg-[#BF944A] text-[#1A1A1A] px-12 py-4 hover:bg-[#E2CAA2] transition-colors duration-300"
           >

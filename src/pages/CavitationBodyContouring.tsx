@@ -67,7 +67,7 @@ export default function CavitationBodyContouring() {
               transition={{ duration: 0.8 }}
               className="font-sans text-[11px] tracking-[0.25em] uppercase text-primary mb-6"
             >
-              Cavitation Fusion · Kensington, London
+              Cavitation Fusion · Chelsea, London
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
@@ -86,7 +86,7 @@ export default function CavitationBodyContouring() {
             >
               A high-performance, non-invasive body contouring treatment
               combining advanced ultrasound cavitation with manual lymphatic
-              drainage, delivered in a private Kensington studio.
+              drainage, delivered in a private Chelsea studio.
             </motion.p>
           </div>
         </section>
@@ -171,7 +171,7 @@ export default function CavitationBodyContouring() {
               Book your Cavitation Fusion session
             </h2>
             <p className="font-sans text-[#F7F5F2]/60 font-light leading-[1.9] mb-10">
-              90 minutes, £150. Private, by appointment only, in Kensington.
+              90 minutes, £150. Private, by appointment only, in Chelsea.
             </p>
             <a
               href={BOOK_URL}

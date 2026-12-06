@@ -141,7 +141,6 @@ export function Footer() {
             </p>
             <ul className="space-y-2.5 mb-4">
               {[
-                { label: "Kensington Studio", href: "/kensington" },
                 { label: "Chelsea Studio", href: "/chelsea" },
                 // Page privée des clientes ayant déjà un forfait — pas de
                 // vente de forfaits sur le site, uniquement ce point d'entrée

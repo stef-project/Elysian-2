@@ -67,7 +67,7 @@ export default function PrenatalPostnatalMassage() {
               transition={{ duration: 0.8 }}
               className="font-sans text-[11px] tracking-[0.25em] uppercase text-primary mb-6"
             >
-              Prenatal & Postnatal Massage · Kensington, London
+              Prenatal & Postnatal Massage · Chelsea, London
             </motion.p>
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
@@ -85,7 +85,7 @@ export default function PrenatalPostnatalMassage() {
               className="font-sans text-lg text-muted-foreground font-light leading-[1.9] max-w-2xl"
             >
               A tailored treatment supporting mothers during and after
-              pregnancy, delivered in a private Kensington studio.
+              pregnancy, delivered in a private Chelsea studio.
             </motion.p>
           </div>
         </section>
@@ -169,7 +169,7 @@ export default function PrenatalPostnatalMassage() {
               Book your Prenatal or Postnatal Massage
             </h2>
             <p className="font-sans text-[#F7F5F2]/60 font-light leading-[1.9] mb-10">
-              45 to 60 minutes, £120. Private, by appointment only, in Kensington.
+              45 to 60 minutes, £120. Private, by appointment only, in Chelsea.
             </p>
             <a
               href={BOOK_URL}
