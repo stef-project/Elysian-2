@@ -23,7 +23,6 @@ export default defineConfig({
           __dirname,
           "cavitation-body-contouring-london/index.html"
         ),
-        chelsea: path.resolve(__dirname, "chelsea/index.html"),
         prenatal: path.resolve(
           __dirname,
           "prenatal-postnatal-massage-london/index.html"

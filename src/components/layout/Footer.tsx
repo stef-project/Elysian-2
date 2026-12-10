@@ -141,7 +141,6 @@ export function Footer() {
             </p>
             <ul className="space-y-2.5 mb-4">
               {[
-                { label: "Chelsea Studio", href: "/chelsea" },
                 // Page privée des clientes ayant déjà un forfait — pas de
                 // vente de forfaits sur le site, uniquement ce point d'entrée
                 // discret (aussi lié dans leurs emails de confirmation/rappel).

@@ -9,10 +9,8 @@ import { MovingAnnouncementModal } from "@/components/ui/MovingAnnouncementModal
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import Legal from "@/pages/Legal";
-import Chelsea from "@/pages/Chelsea";
 import UsePackage from "@/pages/UsePackage";
 import PackageOffer from "@/pages/PackageOffer";
-import BookChelsea from "@/pages/BookChelsea";
 import AdminPortal from "@/pages/AdminPortal";
 import BuyPackage from "@/pages/BuyPackage";
 import BuyPackageSuccess from "@/pages/BuyPackageSuccess";
@@ -50,8 +48,6 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
-      <Route path="/chelsea" component={Chelsea} />
-      <Route path="/book-chelsea" component={BookChelsea} />
       <Route path="/health-check" component={HealthCheck} />
       <Route path="/book-abroad" component={BookAbroad} />
       {PACKAGE_BOOKING_ENABLED && <Route path="/use-package" component={UsePackage} />}

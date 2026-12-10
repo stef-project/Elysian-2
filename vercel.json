@@ -8,17 +8,50 @@
           "key": "Content-Security-Policy",
           "value": "default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
         },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
       ]
     }
   ],
   "redirects": [
-    { "source": "/kensington", "destination": "/", "permanent": true },
-    { "source": "/studios", "destination": "/", "permanent": true }
+    {
+      "source": "/kensington",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/studios",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/chelsea",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/book-chelsea",
+      "destination": "/",
+      "permanent": true
+    }
   ],
   "rewrites": [
     {
@@ -28,10 +61,6 @@
     {
       "source": "/cavitation-body-contouring-london",
       "destination": "/cavitation-body-contouring-london/index.html"
-    },
-    {
-      "source": "/chelsea",
-      "destination": "/chelsea/index.html"
     },
     {
       "source": "/prenatal-postnatal-massage-london",
