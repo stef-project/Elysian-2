@@ -16,7 +16,7 @@ const intents = [
   {
     label: "I want to refine my silhouette",
     treatment: "Body Sculpting",
-    detail: "Maderotherapy & Cavitation Fusion · from £90",
+    detail: "Maderotherapy & Cavitation Fusion · from £110",
   },
   {
     label: "I'm recovering from surgery",

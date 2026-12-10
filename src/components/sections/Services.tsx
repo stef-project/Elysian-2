@@ -47,7 +47,7 @@ const groups = [
         name: "Maderotherapy",
         subtitle: null,
         duration: "60 min",
-        price: "£90",
+        price: "£110",
         contraindicationKey: "maderotherapy",
         calendarUrl: "https://calendar.app.google/n6jfj1dXiKmJoh6D6",
         description:
