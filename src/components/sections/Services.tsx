@@ -62,8 +62,8 @@ const groups = [
         contraindicationKey: "cavitation",
         calendarUrl: "https://calendar.app.google/q5HJGmc1cWBL7wmq5",
         description:
-          "A high-performance body contouring treatment combining advanced cavitation technology with manual lymphatic drainage. Ultrasound waves target stubborn fat non-invasively; lymphatic massage enhances results.",
-        benefits: ["Body contouring", "Reduced fluid retention", "Non-invasive fat reduction", "Enhanced detox"],
+          "A high-performance body contouring treatment combining ultrasound cavitation with manual lymphatic drainage, to visibly refine targeted areas and ease fluid retention. Results vary from person to person.",
+        benefits: ["Body contouring", "Reduced fluid retention", "Visibly refined contours", "Enhanced detox"],
       },
     ],
   },

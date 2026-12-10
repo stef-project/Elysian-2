@@ -13,14 +13,14 @@ const BOOK_URL = buildHealthCheckUrl("cavitation", "https://calendar.app.google/
 const benefits = [
   "Body contouring",
   "Reduced fluid retention",
-  "Non-invasive fat reduction",
+  "Visibly refined contours",
   "Enhanced detox",
 ];
 
 const faqs = [
   {
     q: "What is Cavitation Fusion?",
-    a: "A high-performance body contouring treatment combining advanced cavitation technology with manual lymphatic drainage. Ultrasound waves target stubborn fat non-invasively; lymphatic massage enhances results.",
+    a: "A high-performance body contouring treatment combining ultrasound cavitation with manual lymphatic drainage, to visibly refine targeted areas and ease fluid retention. Results vary from person to person.",
   },
   {
     q: "Is cavitation painful?",
@@ -98,10 +98,10 @@ export default function CavitationBodyContouring() {
               Why Cavitation Fusion?
             </h2>
             <p className="font-sans text-muted-foreground font-light leading-[1.9] mb-5">
-              Ultrasound waves target stubborn fat non-invasively, breaking it
-              down so the body can process it naturally. Manual lymphatic
-              drainage follows to help move that fluid, enhancing the
-              treatment's results and easing any heaviness.
+              Low-frequency ultrasound works on targeted areas non-invasively,
+              then manual lymphatic drainage helps move retained fluid,
+              refining the look of the silhouette and easing any heaviness.
+              Results vary from person to person.
             </p>
             <p className="font-sans text-muted-foreground font-light leading-[1.9]">
               A 90-minute session, combining both techniques in one visit,
