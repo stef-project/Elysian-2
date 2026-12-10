@@ -51,6 +51,11 @@
       "source": "/book-chelsea",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/lymphatic-drainage",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "rewrites": [
