@@ -52,7 +52,7 @@ const groups = [
         calendarUrl: "https://calendar.app.google/n6jfj1dXiKmJoh6D6",
         description:
           "A sculpting massage using wooden tools to stimulate circulation, contour the body, and refine skin texture. Each session delivers visible results through precision pressure and intentional movement.",
-        benefits: ["Reduces cellulite", "Enhances circulation", "Improves skin tone", "Natural detoxification"],
+        benefits: ["Smoother-looking skin", "Supports circulation", "Improves the look of skin tone", "Lighter-feeling body"],
       },
       {
         name: "Cavitation Fusion",
@@ -63,7 +63,7 @@ const groups = [
         calendarUrl: "https://calendar.app.google/q5HJGmc1cWBL7wmq5",
         description:
           "A high-performance body contouring treatment combining ultrasound cavitation with manual lymphatic drainage, to visibly refine targeted areas and ease fluid retention. Results vary from person to person.",
-        benefits: ["Body contouring", "Reduced fluid retention", "Visibly refined contours", "Enhanced detox"],
+        benefits: ["Body contouring", "Reduced fluid retention", "Visibly refined contours", "Lighter-feeling body"],
       },
     ],
   },

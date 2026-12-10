@@ -14,7 +14,7 @@ const benefits = [
   "Body contouring",
   "Reduced fluid retention",
   "Visibly refined contours",
-  "Enhanced detox",
+  "Lighter-feeling body",
 ];
 
 const faqs = [
