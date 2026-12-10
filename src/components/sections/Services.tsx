@@ -30,7 +30,7 @@ const groups = [
         name: "Lymphatic Drainage",
         subtitle: "2 Zones",
         duration: "90 min",
-        price: "£250",
+        price: "£220",
         contraindicationKey: "lymphatic-drainage",
         calendarUrl: "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ03Mt0KA7xJm4fp59G8i-8132VCCEBaNf6tAUbZ6cf-aHA0WGCe-2eHo1Aq4U4l4c-ezs2igFpq",
         description:
@@ -75,7 +75,7 @@ const groups = [
         name: "Post-Op Care",
         subtitle: null,
         duration: "60 min",
-        price: "£120",
+        price: "£130",
         packageNote: "Package recommended",
         packageSummary: "10 sessions · £1200",
         packageLink: "/buy-package",
