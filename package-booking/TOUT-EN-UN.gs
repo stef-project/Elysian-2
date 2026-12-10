@@ -6998,7 +6998,7 @@ function adminInitTreatmentPrices() {
   // contraindicationKey (src/lib/contraindications.ts) — garder synchronisé.
   const rows = [
     ['lymphatic-1z', 'Lymphatic Drainage · 1 Zone', 60, 150, 120],
-    ['lymphatic-2z', 'Lymphatic Drainage · 2 Zones', 90, 220, 200],
+    ['lymphatic-2z', 'Lymphatic Drainage · 2 Zones', 90, 260, 210],
     ['maderotherapy', 'Maderotherapy', 60, 90, 80],
     ['cavitation', 'Cavitation Fusion', 90, 150, 120],
     ['post-op', 'Post-Op Care', 60, 125, 90],
