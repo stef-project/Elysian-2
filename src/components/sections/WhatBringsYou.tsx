@@ -21,7 +21,7 @@ const intents = [
   {
     label: "I'm recovering from surgery",
     treatment: "Post-Op Care",
-    detail: "60 min · £130 · package: 10 sessions, £1,200",
+    detail: "60 min · £110 · package: 10 sessions, £1,200",
   },
   {
     label: "I'm pregnant or postpartum",
