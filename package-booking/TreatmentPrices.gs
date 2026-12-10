@@ -56,7 +56,7 @@ function adminInitTreatmentPrices() {
     ['lymphatic-2z', 'Lymphatic Drainage · 2 Zones', 90, 220, 200],
     ['maderotherapy', 'Maderotherapy', 60, 90, 80],
     ['cavitation', 'Cavitation Fusion', 90, 150, 120],
-    ['post-op', 'Post-Op Care', 60, 110, 90],
+    ['post-op', 'Post-Op Care', 60, 125, 90],
     ['prenatal', 'Prenatal & Postnatal Massage', 60, 120, 90],
   ];
   rows.forEach((r) => {
